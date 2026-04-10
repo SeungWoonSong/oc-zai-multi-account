@@ -1,0 +1,46 @@
+{
+  "name": "oc-zai-multi-account",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for Z.AI / ZhipuAI GLM multi-account API key rotation with automatic failover for Coding Plan rate limits",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "zai",
+    "z.ai",
+    "zhipu",
+    "zhipuai",
+    "glm",
+    "coding-plan",
+    "multi-account",
+    "api-key",
+    "key-rotation",
+    "failover",
+    "rate-limit",
+    "multi-key",
+    "llm"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "typescript": "^5.9.3"
+  }
+}
